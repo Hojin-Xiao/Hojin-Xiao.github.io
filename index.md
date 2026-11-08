@@ -6,9 +6,10 @@ dynamic network-system modeling, and optimization.
 
 ## Research Interests
 
-- Spatiotemporal Modeling
-- Network Optimization
+- Optimization
 - Data-Driven Decision-Making
+- Network System Modeling
+- Decision-focused Learning
 - Transportation and Infrastructure Systems
 
 ## Publications
