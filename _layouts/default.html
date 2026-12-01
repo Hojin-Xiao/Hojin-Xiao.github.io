@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  {% seo %}
+
+  <link rel="stylesheet"
+        href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <header style="text-align:center;">
+
+      <img src="{{ site.logo | relative_url }}"
+           alt="Profile photo"
+           style="width:180px; height:180px;
+                  object-fit:cover;
+                  border-radius:50%;
+                  margin-bottom:15px;">
+
+      <h1>{{ site.title }}</h1>
+
+      <p>
+        <a href="https://www.researchgate.net/profile/Xiao-Wen-16">ResearchGate</a>
+        |
+        <a href="https://www.linkedin.com/in/hojin-xiao/">LinkedIn</a>
+      </p>
+
+
+    </header>
+
+    <section>
+      {{ content }}
+    </section>
+
+  </div>
+</body>
+</html>
