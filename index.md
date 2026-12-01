@@ -1,8 +1,11 @@
-
+<img src="profile.png" alt="Profile photo"
+     style="float:right; width:180px; height:180px;
+            object-fit:cover; border-radius:50%;
+            margin:0 0 20px 20px;">
+            
 # About Me
 
-I am interested in Operations Research,
-dynamic network-system modeling, and optimization.
+I am interested in dynamic network-system modeling, scalable optimization, and their integration to improve system-level decision-making.
 
 ## Research Interests
 
@@ -10,7 +13,7 @@ dynamic network-system modeling, and optimization.
 - Data-Driven Decision-Making
 - Network System Modeling
 - Decision-focused Learning
-- Transportation and Infrastructure Systems
+- Transportation, Supply Chain, and Infrastructure Systems
 
 ## Publications
 
