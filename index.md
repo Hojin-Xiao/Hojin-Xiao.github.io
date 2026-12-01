@@ -30,6 +30,12 @@ I am interested in dynamic network-system modeling, scalable optimization, and t
   *medRxiv*, 2024. **(Co-author)**
   [Paper](https://www.medrxiv.org/content/10.1101/2023.11.29.23299181v1)
 
+## Research Presentations
+
+- **Unsupervised Clustering of Hyperspectral Ocean Color Data for Phytoplankton Mapping **  
+  Columbia University Data Science Institute, 2025. **(First Author)**
+  [Poster](DSI-PRESENTATION-PACE.pdf)
+  
 ## Education
 
 **Columbia University** — New York, NY  
