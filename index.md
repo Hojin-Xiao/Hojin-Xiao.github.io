@@ -1,7 +1,4 @@
-<img src="profile.png" alt="Profile photo"
-     style="float:left; width:180px; height:180px;
-            object-fit:cover; border-radius:50%;
-            margin:0 0 20px 20px;">
+
             
 # About Me
 
