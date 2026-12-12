@@ -8,9 +8,9 @@ I am interested in dynamic network-system modeling, scalable optimization, and t
 
 - Optimization
 - Data-Driven Decision-Making
-- Network System Modeling
+- Dynamic Network System Modeling
 - Decision-focused Learning
-- Transportation, Supply Chain, and Infrastructure Systems
+- Transportation, Supply Chain, Infrastructure, and Market Systems
 
 ## Publications
 
