@@ -6,8 +6,8 @@ I am interested in dynamic network-system modeling, scalable optimization, and t
 
 ## Research Interests
 
-- Optimization
-- Data-Driven Decision-Making
+- Scalable Optimization
+- Data-Driven Optimization and Decision-Making
 - Dynamic Network System Modeling
 - Decision-focused Learning
 - Transportation, Supply Chain, Infrastructure, and Market Systems
