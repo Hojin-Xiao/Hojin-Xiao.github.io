@@ -2,11 +2,11 @@
             
 # About Me
 
-I am interested in dynamic network-system modeling, scalable optimization, and their integration to improve system-level decision-making.
+I am interested in dynamic network-system modeling with uncertainty characterization, scalable optimization, and their integration to improve system-level decision-making.
 
 ## Research Interests
 
-- Scalable Optimization
+- Scalable Optimization under Uncertainty
 - Data-Driven Optimization and Decision-Making
 - Dynamic Network System Modeling
 - Decision-focused Learning
